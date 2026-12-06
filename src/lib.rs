@@ -4,6 +4,10 @@
 //! Real implementation: dracut_items, events, validation, deterministic storage.
 //! Replaces the placeholder stub.
 
+#![forbid(unsafe_code)]
+
+pub mod modules;
+
 use std::collections::BTreeMap;
 use std::fmt;
 

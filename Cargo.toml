@@ -8,3 +8,6 @@ description = "SigmaOS dracut component - boot"
 [lib]
 name = "dracut"
 path = "src/lib.rs"
+
+[dependencies]
+sigmaos_initramfs = { path = "../SigmaOS-initramfs" }
