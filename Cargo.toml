@@ -3,7 +3,7 @@ name = "SigmaOS-dracut"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "SigmaOS dracut component - boot"
+description = "SigmaOS dracut component - backend dispatch"
 
 [lib]
 name = "dracut"

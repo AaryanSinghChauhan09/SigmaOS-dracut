@@ -1,20 +1,28 @@
-// SPDX-License-Identifier: GPL-3.0-or-later
-//! SigmaOS-dracut: dracut component model.
-//!
-//! Dracut-style initramfs assembly: module dirs with files/
-//! payloads and *.sh hooks, staging, ordering, and cpio packing
-//! (see modules.rs).
-
+//! dracut — backend-dispatch library.
 #![forbid(unsafe_code)]
+use std::ffi::OsString;
+use std::path::PathBuf;
+use std::process::{Command, ExitStatus};
 
-pub mod modules;
+/// Locate a backend binary on PATH or in sbin dirs.
+pub fn find_backend(name: &str) -> Option<String> {
+    let mut cands = vec![name.to_string()];
+    for d in [
+        "/usr/sbin",
+        "/sbin",
+        "/usr/bin",
+        "/usr/local/sbin",
+        "/usr/local/bin",
+    ] {
+        cands.push(format!("{d}/{name}"));
+    }
+    cands.into_iter().find(|c| PathBuf::from(c).exists())
+}
 
-#[cfg(test)]
-mod tests {
-    use super::*;
-
-    #[test]
-    fn modules_module_present() {
-        assert!(modules::DracutBuilder::new(None).is_ok());
+/// Run backend with args.
+pub fn run_backend(name: &str, args: &[OsString]) -> std::io::Result<Option<ExitStatus>> {
+    match find_backend(name) {
+        Some(b) => Ok(Some(Command::new(b).args(args).status()?)),
+        None => Ok(None),
     }
 }
