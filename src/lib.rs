@@ -1,5 +1,7 @@
 //! dracut — backend-dispatch library.
 #![forbid(unsafe_code)]
+pub mod modules;
+
 use std::ffi::OsString;
 use std::path::PathBuf;
 use std::process::{Command, ExitStatus};
