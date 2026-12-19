@@ -1,6 +1,6 @@
 ---
 name: sigmaos-dracut-maintenance
-description: Maintain SigmaOS-dracut (system): dracut component
+description: "Maintain SigmaOS-dracut (system): dracut component"
 ---
 
 # SigmaOS-dracut Maintenance & Parity Skill
