@@ -7,7 +7,7 @@ description = "dracut multicall CLI - backend dispatch over system tools"
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-dracut"]
 depends_on = []
 
 [maturity]
