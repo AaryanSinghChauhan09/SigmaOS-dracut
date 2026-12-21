@@ -3,7 +3,7 @@ name = "SigmaOS-dracut"
 tier = 2
 stability = "beta"
 language = "rust"
-description = "dracut component"
+description = "dracut multicall CLI - backend dispatch over system tools"
 upstream = []
 
 [contract]
