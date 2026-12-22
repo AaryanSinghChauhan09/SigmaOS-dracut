@@ -4,7 +4,7 @@ dracut component
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-dracut`
 - **Maturity:** Implemented
 - **Language:** rust
 
