@@ -1,6 +1,7 @@
 ## SigmaOS-dracut
 
 - [Home](Home.md)
+- [Development-Plan](Development-Plan.md) — SigmaOS-dracut — Development Plan
 - [dracut_Wiki](dracut_Wiki.md) — SigmaOS-dracut Component Wiki
 - [Regression-matrix](Regression-matrix.md) — SigmaOS-SigmaOS-dracut — Regression Matrix
 - [SIGMAOS-DRACUT_Wiki](SIGMAOS-DRACUT_Wiki.md) — SigmaOS-SigmaOS-dracut Component Wiki
