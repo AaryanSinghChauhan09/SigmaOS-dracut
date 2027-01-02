@@ -61,7 +61,7 @@ trap 'rm -rf "$STAGE"' EXIT
 mkdir -p "${STAGE}/DEBIAN" \
          "${STAGE}/usr/bin" \
          "${STAGE}/usr/share/doc/sigmaos-dracut"
-install -m 755 "target/${TARGET_SUBDIR}${PROFILE}/SigmaOS_dracut" \
+install -m 755 "target/${TARGET_SUBDIR}${PROFILE}/SigmaOS-dracut" \
         "${STAGE}/usr/bin/sigmaos-dracut"
 install -m 644 debian/copyright \
         "${STAGE}/usr/share/doc/sigmaos-dracut/copyright"
